@@ -5,16 +5,14 @@
     CodeBehind="Dashboard.aspx.cs"
     Inherits="Project.Dashboard" %>
 
+<asp:Content ID="DashboardHead" ContentPlaceHolderID="head" runat="server">
+    <!-- Dashboard Stylesheet (loaded in <head> so it applies before first paint - no style flash) -->
+    <link href="Content/Dashboard.css" rel="stylesheet" />
+</asp:Content>
+
 <asp:Content ID="DashboardContent"
     ContentPlaceHolderID="ContentPlaceHolder1"
     runat="server">
-
-    <!-- Dashboard Stylesheets -->
-    <link href="Content/Dashboard.css" rel="stylesheet" />
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
 
     <div class="dashboard-page">
 

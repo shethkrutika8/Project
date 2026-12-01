@@ -4,7 +4,7 @@
     Inherits="Project.Login" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
-    <link href="Content/Login.css" rel="stylesheet" />
+    <link href="Content/Login.css?v=20261201" rel="stylesheet" />
 </asp:Content>
 
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">

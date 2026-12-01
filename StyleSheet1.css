@@ -805,6 +805,15 @@ label {
 @media (min-width: 992px) {
     .navbar-collapse {
         display: block !important;
+        min-width: 0;
+        flex-wrap: wrap;
+        row-gap: 8px;
+    }
+
+    /* Allow nav items to wrap instead of overflowing the viewport horizontally */
+    .navbar-nav {
+        flex-wrap: wrap;
+        row-gap: 4px;
     }
 
     .navbar-toggler {
